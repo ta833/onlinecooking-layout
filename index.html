@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Cooking My Style</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+
+  <style>
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#000;color:#fff}
+
+    /* NAVBAR */
+    .navbar{background:#f7931e;padding:12px 0}
+    .navbar-brand{color:#fff!important;font-weight:bold;display:flex;align-items:center}
+    .navbar-brand img{width:42px;height:42px;border-radius:50%;margin-right:8px}
+    .nav-link{color:#fff!important;margin:0 10px;font-weight:500}
+    .btn-sign{background:#000;color:#fff;border-radius:8px;padding:6px 18px}
+
+    /* HERO */
+    .hero{background:url('ind1.jpg') center/cover no-repeat;min-height:80vh;position:relative}
+    .hero::before{content:'';position:absolute;inset:0;background:rgba(0,0,0,.6)}
+    .hero-content{position:relative;z-index:2;padding:100px 15px}
+    .hero h1{font-size:40px;font-weight:bold}
+    .hero p{max-width:520px;color:#ddd}
+    .btn-main{background:#f7931e;color:#fff;border-radius:25px;padding:10px 30px;font-weight:600}
+
+    /* ICON STRIP */
+    .icon-strip{background:#111;padding:30px 0}
+    .icon-box{text-align:center}
+    .icon-box img{width:60px;margin-bottom:10px}
+
+    /* SECTION TITLE */
+    .section-title{text-align:center;margin:60px 0 30px;font-size:28px;font-weight:bold}
+
+    /* CARDS */
+    .food-card{background:#111;border-radius:18px;overflow:hidden}
+    .food-card img{width:100%;height:200px;object-fit:cover}
+    .food-card .card-body{padding:15px}
+
+    /* BLOG */
+    .blog-card{background:#111;border-radius:15px;padding:15px}
+
+    /* FOOTER */
+    footer{background:#f7b271;color:#000;padding:40px 0}
+    footer a{color:#000;text-decoration:none;display:block;margin-bottom:6px;font-size:14px}
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg">
+  <div class="container">
+    <a class="navbar-brand" href="#"><img src="logo.jpg">My Receipe</a>
+    <div class="collapse navbar-collapse justify-content-center">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="cours.html">Courses</a></li>
+        <li class="nav-item"><a class="nav-link" href="blog.html">Blogs</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="d-flex align-items-center">
+      <i class="bi bi-cart3 text-white fs-5 me-3"></i>
+      <i class="bi bi-person-circle text-white fs-5 me-3"></i>
+      <a href="signin.html"><button class="btn btn-sign">Sign In</button></a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container hero-content">
+    <h1></h1>
+    <p></p>
+    <button class="btn btn-main">Explore Courses</button>
+  </div>
+</section>
+
+<!-- ICON STRIP -->
+<section class="icon-strip">
+  <div class="container">
+    <div class="row">
+      <div class="col-3 icon-box"><img src="ind3.jpg"><div>Expert Chefs</div></div>
+      <div class="col-3 icon-box"><img src="ind2.jpg"><div>Fresh Food</div></div>
+      <div class="col-3 icon-box"><img src="ind2.jpg"><div>Quality Course</div></div>
+      <div class="col-3 icon-box"><img src="ind2.jpg"><div>Best Price</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- POPULAR COURSES -->
+<div class="section-title">Popular Courses</div>
+<div class="container">
+  <div class="row g-4">
+    <div class="col-md-4"><div class="food-card"><img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092"><div class="card-body">Italian Cuisine</div></div></div>
+    <div class="col-md-4"><div class="food-card"><img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe"><div class="card-body">Indian Recipes</div></div></div>
+    <div class="col-md-4"><div class="food-card"><img src="https://images.unsplash.com/photo-1551218808-94e220e084d2"><div class="card-body">Baking Classes</div></div></div>
+  </div>
+</div>
+
+<!-- BLOGS -->
+<div class="section-title">Our Blogs</div>
+<div class="container mb-5">
+  <div class="row g-4">
+    <div class="col-md-4"><div class="blog-card">Why Cooking at Home is Healthy</div></div>
+    <div class="col-md-4"><div class="blog-card">10 Easy Recipes for Beginners</div></div>
+    <div class="col-md-4"><div class="blog-card">World Cuisines Explained</div></div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="row">
+      <div class="col-md-4"><b>My Cooking My Style</b><p>Learn cooking easily with expert guidance.</p></div>
+      <div class="col-md-4"><b>Quick Links</b><a href="#">Home</a><a href="#">Courses</a><a href="#">Blogs</a><a href="#">Contact</a></div>
+      <div class="col-md-4"><b>Contact</b><p>Chennai, Guindy<br>+91 9876543210<br>info@gmail.com</p></div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

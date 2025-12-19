@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+
+  <style>
+    body{
+      margin:0;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    /* Navbar */
+    .navbar{
+      background:#f7931e;
+      padding:12px 0;
+    }
+    .navbar-brand{
+      color:#fff !important;
+      font-weight:bold;
+      display:flex;
+      align-items:center;
+    }
+    .navbar-brand img{
+      width:40px;
+      height:40px;
+      border-radius:50%;
+      margin-right:8px;
+    }
+    .nav-link{
+      color:#fff !important;
+      font-weight:500;
+      margin:0 10px;
+    }
+    .btn-sign{
+      background:#000;
+      color:#fff;
+      border-radius:8px;
+      padding:6px 16px;
+      font-weight:500;
+    }
+
+    /* Hero Section */
+    .hero{
+      min-height:calc(100vh - 72px);
+      background:url('https://images.unsplash.com/photo-1521791136064-7986c2920216') center/cover no-repeat;
+      position:relative;
+    }
+    .hero::before{
+      content:"";
+      position:absolute;
+      inset:0;
+      background:rgba(255,255,255,0.6);
+    }
+
+    .hero-content{
+      position:relative;
+      z-index:2;
+      padding:60px 20px;
+    }
+
+    .info-box, .form-box{
+      background:#fff;
+      border-radius:12px;
+      padding:14px;
+      margin-bottom:15px;
+      box-shadow:0 6px 20px rgba(0,0,0,0.15);
+    }
+
+    .info-box{
+      font-weight:500;
+    }
+
+    .form-control{
+      border-radius:10px;
+      margin-bottom:15px;
+      padding:10px 12px;
+    }
+
+    .submit-btn{
+      background:#1e90ff;
+      color:#fff;
+      border:none;
+      border-radius:10px;
+      padding:10px 30px;
+      font-weight:600;
+    }
+
+    .form-title{
+      font-size:22px;
+      font-weight:bold;
+      margin-bottom:15px;
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg">
+  <div class="container">
+    <a class="navbar-brand" href="#">
+      <img src="logo.jpg" alt="logo">My Receipe
+    </a>
+
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse justify-content-center" id="menu">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="cours.html">Courses</a></li>
+        <li class="nav-item"><a class="nav-link" href="blog.html">Blogs</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="d-flex align-items-center">
+      <i class="bi bi-cart3 text-white fs-5 me-3"></i>
+      <i class="bi bi-person-circle text-white fs-5 me-3"></i>
+     <a href="signin.html"><button class="btn btn-sign">Sign In</button></a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container hero-content">
+    <div class="row align-items-start">
+
+      <!-- LEFT INFO -->
+      <div class="col-md-5">
+        <div class="info-box">Chennai,Guindy</div>
+        <div class="info-box">91+3873902383</div>
+        <div class="info-box">Nazer@gmail.com</div>
+        <div class="info-box">landmark-IOB bank Opposit</div>
+      </div>
+
+      <!-- RIGHT FORM -->
+      <div class="col-md-6 offset-md-1">
+        <div class="form-title">Get Your Message</div>
+        <input type="text" class="form-control" placeholder="Name">
+        <input type="text" class="form-control" placeholder="Phone No">
+        <input type="email" class="form-control" placeholder="E-mail">
+        <textarea class="form-control" rows="4" placeholder="Message..."></textarea>
+        <button class="submit-btn mt-2">Submit</button>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
